@@ -1,0 +1,19 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.foods-container{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+ 
+  gap: 20px;
+ 
+}
+.food-container-parent{
+   max-width: 1000px;
+   display: flex;
+   margin: 100px auto;
+gap: 40px;
+
+}
